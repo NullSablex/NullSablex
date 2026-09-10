@@ -1,61 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" font-family="'Fira Code', 'Courier New', monospace" font-size="14">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" font-family="'Fira Code', 'Courier New', monospace" font-size="14">
   <defs>
     <style>
       .logo  { fill: #00ff41; }
-      .key   { fill: #39ff5e; font-weight: 700; }
+      .key   { fill: #00ff41; font-weight: 700; }
       .val   { fill: #c9d1d9; }
       .title { fill: #00ff41; font-weight: 700; }
+      .at    { fill: #bb9af7; }
       .sep   { fill: #1f6f3f; }
-      .accent{ fill: #e3b341; }
+      .on    { fill: #7dcfff; }
+      .kana  { fill: #1f6f3f; opacity: .45; font-size: 12px; letter-spacing: 2px; }
       .line  { opacity: 0; animation: fade .35s ease-out forwards; }
       @keyframes fade { to { opacity: 1; } }
-      .r1  { animation-delay: .05s } .r2  { animation-delay: .15s }
-      .r3  { animation-delay: .25s } .r4  { animation-delay: .35s }
-      .r5  { animation-delay: .45s } .r6  { animation-delay: .55s }
-      .r7  { animation-delay: .65s } .r8  { animation-delay: .75s }
-      .r9  { animation-delay: .85s }
+      .r1 { animation-delay: .05s } .r2 { animation-delay: .15s }
+      .r3 { animation-delay: .25s } .r4 { animation-delay: .35s }
+      .r5 { animation-delay: .45s } .r6 { animation-delay: .55s }
+      .r7 { animation-delay: .65s } .r8 { animation-delay: .75s }
+      .r9 { animation-delay: .85s }
       .cursor { animation: blink 1s steps(1) infinite; fill: #00ff41; }
       @keyframes blink { 50% { opacity: 0; } }
       text { white-space: pre; }
     </style>
   </defs>
 
+  <rect x="1" y="1" width="758" height="248" rx="10" fill="#0d1117" stroke="#1f6f3f" stroke-width="1"/>
+
+  <!-- cantos tipo HUD -->
+  <g stroke="#00ff41" stroke-width="1.5" fill="none" opacity=".7">
+    <path d="M12 30 L12 12 L30 12"/>
+    <path d="M730 12 L748 12 L748 30"/>
+    <path d="M12 220 L12 238 L30 238"/>
+    <path d="M748 220 L748 238 L730 238"/>
+  </g>
+
+  <!-- katakana decorativo -->
+  <text class="kana" x="722" y="62" text-anchor="middle"><tspan x="722" dy="0">バ</tspan><tspan x="722" dy="18">ッ</tspan><tspan x="722" dy="18">ク</tspan><tspan x="722" dy="18">エ</tspan><tspan x="722" dy="18">ン</tspan><tspan x="722" dy="18">ド</tspan></text>
+
   <g class="logo">
-    <text class="line r1" x="20" y="40"  xml:space="preserve">      ╱╲      </text>
-    <text class="line r2" x="20" y="60"  xml:space="preserve">     ╱  ╲     </text>
-    <text class="line r3" x="20" y="80"  xml:space="preserve">    ╱ ╱╲ ╲    </text>
-    <text class="line r4" x="20" y="100" xml:space="preserve">   ╱ ╱  ╲ ╲   </text>
-    <text class="line r5" x="20" y="120" xml:space="preserve">  ╱ ╱────╲ ╲  </text>
-    <text class="line r6" x="20" y="140" xml:space="preserve"> ╱ ╱      ╲ ╲ </text>
-    <text class="line r7" x="20" y="160" xml:space="preserve">╱_╱        ╲_╲</text>
+    <text class="line r1" x="36" y="60"  xml:space="preserve">      ╱╲      </text>
+    <text class="line r2" x="36" y="80"  xml:space="preserve">     ╱  ╲     </text>
+    <text class="line r3" x="36" y="100" xml:space="preserve">    ╱ ╱╲ ╲    </text>
+    <text class="line r4" x="36" y="120" xml:space="preserve">   ╱ ╱  ╲ ╲   </text>
+    <text class="line r5" x="36" y="140" xml:space="preserve">  ╱ ╱────╲ ╲  </text>
+    <text class="line r6" x="36" y="160" xml:space="preserve"> ╱ ╱      ╲ ╲ </text>
+    <text class="line r7" x="36" y="180" xml:space="preserve">╱_╱        ╲_╲</text>
   </g>
 
   <g>
-    <text class="line r1 title" x="200" y="40" xml:space="preserve">nullsablex<tspan class="sep">@</tspan>github</text>
-    <text class="line r1 sep"   x="200" y="56" xml:space="preserve">─────────────────────────────────</text>
+    <text class="line r1 title" x="216" y="60" xml:space="preserve">nullsablex<tspan class="at">@</tspan>github</text>
+    <text class="line r1 sep"   x="216" y="76" xml:space="preserve">──────────────────────────────</text>
 
-    <text class="line r2 key" x="200" y="80"  xml:space="preserve">Role      <tspan class="sep">:</tspan> </text>
-    <text class="line r2 val" x="300" y="80"  xml:space="preserve">Backend Developer</text>
+    <text class="line r2 key" x="216" y="100" xml:space="preserve">Função     <tspan class="sep">:</tspan></text>
+    <text class="line r2 val" x="324" y="100" xml:space="preserve">Desenvolvedor Backend</text>
 
-    <text class="line r3 key" x="200" y="100" xml:space="preserve">Backend   <tspan class="sep">:</tspan> </text>
-    <text class="line r3 val" x="300" y="100" xml:space="preserve">CodeIgniter · Node.js</text>
+    <text class="line r3 key" x="216" y="120" xml:space="preserve">Backend    <tspan class="sep">:</tspan></text>
+    <text class="line r3 val" x="324" y="120" xml:space="preserve">CodeIgniter · Node.js</text>
 
-    <text class="line r4 key" x="200" y="120" xml:space="preserve">Languages <tspan class="sep">:</tspan> </text>
-    <text class="line r4 val" x="300" y="120" xml:space="preserve">PHP · JavaScript · Rust · Pawn</text>
+    <text class="line r4 key" x="216" y="140" xml:space="preserve">Linguagens <tspan class="sep">:</tspan></text>
+    <text class="line r4 val" x="324" y="140" xml:space="preserve">PHP · JavaScript · Rust · Pawn</text>
 
-    <text class="line r5 key" x="200" y="140" xml:space="preserve">Databases <tspan class="sep">:</tspan> </text>
-    <text class="line r5 val" x="300" y="140" xml:space="preserve">MySQL · SQLite</text>
+    <text class="line r5 key" x="216" y="160" xml:space="preserve">Bancos     <tspan class="sep">:</tspan></text>
+    <text class="line r5 val" x="324" y="160" xml:space="preserve">MySQL · SQLite</text>
 
-    <text class="line r6 key" x="200" y="160" xml:space="preserve">Focus     <tspan class="sep">:</tspan> </text>
-    <text class="line r6 val" x="300" y="160" xml:space="preserve">Backend · APIs · Plugins</text>
+    <text class="line r6 key" x="216" y="180" xml:space="preserve">Foco       <tspan class="sep">:</tspan></text>
+    <text class="line r6 val" x="324" y="180" xml:space="preserve">APIs · Automação · Plugins</text>
 
-    <text class="line r7 key" x="200" y="180" xml:space="preserve">Coffee    <tspan class="sep">:</tspan> </text>
-    <text class="line r7 accent" x="300" y="180" xml:space="preserve">████████████████ ∞ ml</text>
+    <text class="line r7 key" x="216" y="200" xml:space="preserve">Status     <tspan class="sep">:</tspan></text>
+    <text class="line r7 on"  x="324" y="200" xml:space="preserve">● disponível para projetos</text>
 
-    <text class="line r8 key" x="200" y="200" xml:space="preserve">Status    <tspan class="sep">:</tspan> </text>
-    <text class="line r8 val" x="300" y="200" xml:space="preserve">Available for projects </text>
-    <text class="line r8"     x="510" y="200" xml:space="preserve"><tspan class="accent">●</tspan></text>
-
-    <text class="line r9"     x="200" y="230" xml:space="preserve"><tspan class="title">$</tspan> <tspan class="val">_</tspan><tspan class="cursor">█</tspan></text>
+    <text class="line r9" x="216" y="226" xml:space="preserve"><tspan class="title">$</tspan> <tspan class="val">_</tspan><tspan class="cursor">█</tspan></text>
   </g>
 </svg>

@@ -2,124 +2,111 @@
 
 <img src="header.svg" alt="NullSablex" width="760"/>
 
-### 🇧🇷 Desenvolvedor Backend &nbsp;·&nbsp; 🇺🇸 Backend Developer
+**Desenvolvedor Backend**
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3500&pause=900&color=58A6FF&center=true&vCenter=true&multiline=false&width=700&height=40&lines=Backend+Developer+%E2%80%A2+CodeIgniter+%E2%80%A2+Node.js;Desenvolvedor+Backend+%E2%80%A2+APIs+%E2%80%A2+Banco+de+dados;Turning+coffee+into+code+%E2%98%95+%E2%86%92+%7B+%7D)](https://git.io/typing-svg)
+<sub>バックエンド開発者</sub>
 
-<a href="mailto:contato@nullsablex.com"><img src="https://img.shields.io/badge/●_Available_for_projects-2ea043?style=for-the-badge&labelColor=0d1117" alt="Open to work"/></a>
+<img src="neofetch.svg" alt="nullsablex@github" width="760"/>
 
 </div>
 
 ---
+
+## Stack
 
 <div align="center">
 
-<img src="neofetch.svg" alt="neofetch" width="760"/>
+![CodeIgniter](https://img.shields.io/badge/CodeIgniter_3%2F4-00ff41?style=flat-square&logo=codeigniter&logoColor=00ff41&labelColor=0d1117&color=1f6f3f)
+![Node.js](https://img.shields.io/badge/Node.js-00ff41?style=flat-square&logo=nodedotjs&logoColor=00ff41&labelColor=0d1117&color=1f6f3f)
+
+![PHP](https://img.shields.io/badge/PHP-bb9af7?style=flat-square&logo=php&logoColor=bb9af7&labelColor=0d1117&color=3b3054)
+![JavaScript](https://img.shields.io/badge/JavaScript-bb9af7?style=flat-square&logo=javascript&logoColor=bb9af7&labelColor=0d1117&color=3b3054)
+![Rust](https://img.shields.io/badge/Rust-bb9af7?style=flat-square&logo=rust&logoColor=bb9af7&labelColor=0d1117&color=3b3054)
+![Pawn](https://img.shields.io/badge/Pawn-bb9af7?style=flat-square&logoColor=bb9af7&labelColor=0d1117&color=3b3054)
+
+![MySQL](https://img.shields.io/badge/MySQL-7dcfff?style=flat-square&logo=mysql&logoColor=7dcfff&labelColor=0d1117&color=1d3b4d)
+![SQLite](https://img.shields.io/badge/SQLite-7dcfff?style=flat-square&logo=sqlite&logoColor=7dcfff&labelColor=0d1117&color=1d3b4d)
+![Git](https://img.shields.io/badge/Git-7dcfff?style=flat-square&logo=git&logoColor=7dcfff&labelColor=0d1117&color=1d3b4d)
+![Linux](https://img.shields.io/badge/Linux-7dcfff?style=flat-square&logo=linux&logoColor=7dcfff&labelColor=0d1117&color=1d3b4d)
 
 </div>
 
 ---
 
-## 🛠️ &nbsp;Stack
+## Foco atual
 
-<div align="center">
-
-**Backend & Frameworks**
-
-![CodeIgniter](https://img.shields.io/badge/CodeIgniter_3%2F4-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-**Languages / Linguagens**
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Pawn](https://img.shields.io/badge/Pawn-8B0000?style=for-the-badge&logoColor=white)
-
-**Databases**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Composer](https://img.shields.io/badge/Composer-885630?style=for-the-badge&logo=composer&logoColor=white)
-![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-</div>
-
----
-
-## 📈 &nbsp;Most Used &nbsp;·&nbsp; Mais Utilizado
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NullSablex&theme=github_dark" alt="Top Languages by Repo" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=NullSablex&theme=github_dark" alt="Most Commit Language" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=NullSablex&theme=github_dark&utcOffset=-3" alt="Productive Time" />
-
-</div>
-
----
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NullSablex/NullSablex/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NullSablex/NullSablex/output/snake.svg" />
-  <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/NullSablex/NullSablex/output/snake.svg" />
-</picture>
-
-</div>
-
----
-
-## 🎯 &nbsp;Focus &nbsp;·&nbsp; Foco Atual
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🇺🇸 Building
-- Robust web apps with **CodeIgniter**
-- RESTful APIs with **Node.js / Express**
-- Data management & automation systems
-- Plugin development (**Rust** for SA-MP / Open Multiplayer)
-
-### 🇺🇸 Learning
-- Software architecture & clean code
-- SQL query optimization
-- Performance & low-level systems
-
-</td>
-<td width="50%" valign="top">
-
-### 🇧🇷 Desenvolvendo
-- Aplicações web robustas com **CodeIgniter**
+- Aplicações web com **CodeIgniter 3/4**
 - APIs RESTful com **Node.js / Express**
 - Sistemas de gerenciamento e automação
-- Plugins em **Rust** para SA-MP / Open Multiplayer
-
-### 🇧🇷 Aprendendo
-- Arquitetura de software & clean code
-- Otimização de queries SQL
-- Performance & sistemas de baixo nível
-
-</td>
-</tr>
-</table>
+- Plugins em **Rust** para SA-MP / open.mp
+- Arquitetura de software, otimização de queries e performance
 
 ---
 
-## 📫 &nbsp;Contact &nbsp;·&nbsp; Contato
+## Serviços
+
+Trabalhos sob encomenda para **SA-MP / open.mp**:
+
+**Servidor**
+- Instalação e configuração de servidor do zero
+- Instalação, configuração e ajuste de plugins
+- Manutenção e resolução de problemas de ambiente
+
+**Scripting (Pawn)**
+- Novos sistemas e funcionalidades em Pawn
+- Correção de bugs e ajustes no que já está escrito
+- Integração com banco de dados e serviços externos
+
+**Painel UCP**
+- Criação completa, do zero — interface, backend e integração com o servidor
+- Backend e integração sobre uma UI que você já tenha pronta
+- Integração com o banco de dados do gamemode, autenticação e área do jogador
+
+**O que não faço:** criação de gamemode do zero nem sistemas grandes demais. Fora isso,
+scripts em Pawn no geral eu atendo normalmente.
+
+Cada projeto tem escopo e prazo próprios, então o **valor é combinado caso a caso**.
+
+**Antes de me chamar, tenha essas respostas prontas:**
+
+1. **O que você quer** — em uma frase. Exemplo: *"UCP com login, painel do jogador e loja de VIP"*. Não é preciso saber os termos técnicos, só o que o sistema deve fazer.
+2. **O que já existe** — servidor no ar? qual gamemode? UI pronta? site atual? Se já há algo feito, basta me dizer em que foi escrito (PHP, Node, etc.) e o banco usado — não precisa mandar código nenhum para eu orçar.
+3. **Onde roda** — VPS própria, host compartilhado, ou ainda não tem nada.
+4. **Prazo** — data limite real, se houver.
+5. **Orçamento** — a faixa que você tem em mente.
+
+Não sei responder a *"quanto custa um UCP?"* sem isso — o mesmo pedido pode ser
+um trabalho de dois dias ou de dois meses. Pedido vago volta como estas perguntas,
+então mandar tudo de uma vez economiza o tempo dos dois.
+
+---
+
+## Contato
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contato@nullsablex.com)
-[![Discord](https://img.shields.io/badge/-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1438635367463915611)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-00ff41?style=flat-square&logo=googlechrome&logoColor=00ff41&labelColor=0d1117&color=1f6f3f)](https://nullsablex.com)
+[![Email](https://img.shields.io/badge/Email-00ff41?style=flat-square&logo=gmail&logoColor=00ff41&labelColor=0d1117&color=1f6f3f)](mailto:contato@nullsablex.com)
+[![Discord](https://img.shields.io/badge/Discord-bb9af7?style=flat-square&logo=discord&logoColor=bb9af7&labelColor=0d1117&color=3b3054)](https://discord.com/users/1438635367463915611)
+[![SimpleX](https://img.shields.io/badge/SimpleX-7dcfff?style=flat-square&logo=simplex&logoColor=7dcfff&labelColor=0d1117&color=1d3b4d)](https://smp16.simplex.im/a#3srnYeOsTFJX63FkhkLypvRKywAuybptYxVZC8qeSuo)
+
+<sub>Respondo mais rápido por <b>TikTok</b>, <b>e-mail</b> ou <b>SimpleX</b>.<br/>
+O portfólio também tem formulário de contato — dá no mesmo.</sub>
+
+</div>
+
+---
+
+## Redes
+
+<div align="center">
+
+[![TikTok](https://img.shields.io/badge/TikTok-7dcfff?style=flat-square&logo=tiktok&logoColor=7dcfff&labelColor=0d1117&color=1d3b4d)](https://www.tiktok.com/@nullsablex_ofc)
+[![YouTube](https://img.shields.io/badge/YouTube-bb9af7?style=flat-square&logo=youtube&logoColor=bb9af7&labelColor=0d1117&color=3b3054)](https://www.youtube.com/@NullSablex)
+[![Twitch](https://img.shields.io/badge/Twitch-bb9af7?style=flat-square&logo=twitch&logoColor=bb9af7&labelColor=0d1117&color=3b3054)](https://www.twitch.tv/nullsablex)
+[![Kick](https://img.shields.io/badge/Kick-00ff41?style=flat-square&logo=kick&logoColor=00ff41&labelColor=0d1117&color=1f6f3f)](https://kick.com/nullsablex)
+[![Bluesky](https://img.shields.io/badge/Bluesky-7dcfff?style=flat-square&logo=bluesky&logoColor=7dcfff&labelColor=0d1117&color=1d3b4d)](https://bsky.app/profile/nullsablex.com)
+[![Codeberg](https://img.shields.io/badge/Codeberg-00ff41?style=flat-square&logo=codeberg&logoColor=00ff41&labelColor=0d1117&color=1f6f3f)](https://codeberg.org/NullSablex)
 
 </div>
 
@@ -127,11 +114,7 @@
 
 <div align="center">
 
-[![Stars](https://img.shields.io/github/stars/NullSablex?style=for-the-badge&logo=github&label=Stars&labelColor=0d1117&color=e3b341)](https://github.com/NullSablex)
-![Profile Views](https://komarev.com/ghpvc/?username=NullSablex&color=e3b341&style=for-the-badge&label=VIEWS)
-
-<img src="https://github-readme-quotes.vercel.app/quote?theme=tokyonight&quoteCategory=programming&author=true&border=true" alt="Dev quote" />
+[![Stars](https://img.shields.io/github/stars/NullSablex?style=flat-square&logo=github&label=stars&labelColor=0d1117&color=1f6f3f)](https://github.com/NullSablex)
+![Profile Views](https://komarev.com/ghpvc/?username=NullSablex&color=bb9af7&style=flat-square&label=views)
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00b32d,50:00ff41,100:39ff5e&height=120&section=footer&text=Thanks%20for%20visiting!&fontSize=22&fontColor=0d1117&animation=twinkling&fontAlignY=70" alt="footer" width="100%"/>
